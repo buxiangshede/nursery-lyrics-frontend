@@ -8,8 +8,8 @@ type LyricsResponse = {
   inspiration: string;
 };
 
-const FALLBACK_BACKEND = '';
-const BACKEND_BASE = (typeof __BACKEND_URL__ !== 'undefined' && __BACKEND_URL__) || FALLBACK_BACKEND;
+const FALLBACK_BACKEND = 'https://song.lsshmx.shop';
+const BACKEND_BASE = FALLBACK_BACKEND;
 const buildEndpoint = () => {
   const normalized = BACKEND_BASE.trim().replace(/\/$/, '');
   // const normalized = 'localhost:8787';
